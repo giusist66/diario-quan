@@ -1,0 +1,16 @@
+{
+  "name": "Diario Quan",
+  "short_name": "Diario Quan",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef5ef",
+  "theme_color": "#166534",
+  "icons": [
+    {
+      "src": "iconn.png",
+      "sizes": "any",
+      "type": "image/png"
+    }
+  ]
+}
