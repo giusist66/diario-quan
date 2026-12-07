@@ -1,4 +1,5 @@
-const CACHE = 'diario-quan-v1';
+
+const CACHE = 'diario-quan-v2';
 
 const FILES = [
   './',
@@ -9,9 +10,14 @@ const FILES = [
 
 self.addEventListener('install', event => {
   event.waitUntil(
-    caches.open(CACHE).then(cache => cache.addAll(FILES))
+    caches.open(CACHE).then(cache =>
+      cache.addAll(
+        FILES.map(url =>
+          new Request(url, { cache: 'reload' })
+        )
+      )
+    ).then(() => self.skipWaiting())
   );
-  self.skipWaiting();
 });
 
 self.addEventListener('activate', event => {
@@ -31,7 +37,7 @@ self.addEventListener('fetch', event => {
   if (new URL(event.request.url).origin !== self.location.origin) return;
 
   event.respondWith(
-    fetch(event.request).then(response => {
+    fetch(event.request, { cache: 'no-store' }).then(response => {
       if (response.ok) {
         const copy = response.clone();
         caches.open(CACHE).then(cache =>
@@ -50,3 +56,4 @@ self.addEventListener('fetch', event => {
     )
   );
 });
+
