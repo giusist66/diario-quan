@@ -1,9 +1,10 @@
 
-const CACHE = 'diario-quan-v2';
+const CACHE = 'diario-quan-v9';
 
 const FILES = [
   './',
   './index.html',
+  './nutrienti.js',
   './manifest.json',
   './iconn.png'
 ];
