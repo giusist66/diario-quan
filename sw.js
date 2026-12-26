@@ -1,5 +1,5 @@
 
-const CACHE = 'diario-quan-v9.4.2';
+const CACHE = 'diario-quan-v9.4.3';
 
 const FILES = [
   './',

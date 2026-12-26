@@ -17,3 +17,7 @@ Ricerca rapida, simulazione multipla con registrazione facoltativa, tabella sett
 
 ## V9.4.2
 Riepilogo peso domenicale, variazione totale e analisi per periodo.
+
+
+## V9.4.3
+Aggiunta della sezione espandibile La Dieta del Quan in Altro, con il testo storico fornito dall’utente. Nessuna modifica alle funzionalità.
