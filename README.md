@@ -7,3 +7,7 @@ PDF unico in Altro, riferimenti e percentuali in Analisi, carico glicemico per p
 
 ## V9.2
 Colori anche per confronti orientativi, messaggi dinamici, fibre con obiettivo minimo e barra normale. I colori indicano il confronto numerico, non un giudizio clinico. Dati incompleti in grigio. Formato dati invariato.
+
+V9.4: sezioni espandibili Nutrienti e Analisi, storico integrato, confronto alimenti e simulatore di porzioni. Riferimenti orientativi, non prescrizioni.
+
+V9.4 definitiva: Idee per domani, classificazione locale automatica e personalizzabile, frequenze e medie su 7/14 giorni.
