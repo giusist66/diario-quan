@@ -14,3 +14,6 @@ V9.4 definitiva: Idee per domani, classificazione locale automatica e personaliz
 
 ## V9.4.1
 Ricerca rapida, simulazione multipla con registrazione facoltativa, tabella settimanale.
+
+## V9.4.2
+Riepilogo peso domenicale, variazione totale e analisi per periodo.
