@@ -11,3 +11,6 @@ Colori anche per confronti orientativi, messaggi dinamici, fibre con obiettivo m
 V9.4: sezioni espandibili Nutrienti e Analisi, storico integrato, confronto alimenti e simulatore di porzioni. Riferimenti orientativi, non prescrizioni.
 
 V9.4 definitiva: Idee per domani, classificazione locale automatica e personalizzabile, frequenze e medie su 7/14 giorni.
+
+## V9.4.1
+Ricerca rapida, simulazione multipla con registrazione facoltativa, tabella settimanale.
